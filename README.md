@@ -45,7 +45,7 @@ reachable `:8000` and `:8443` entrypoints.
 - `charly.yml` — the `traefik:` candy entity (description, `require`, `var`,
   `port`, `volume`, `service`, `plan`) plus its `skill:` entity.
 - `traefik.yml` — the static config copied to `/etc/traefik/traefik.yml`.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
