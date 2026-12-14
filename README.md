@@ -17,7 +17,7 @@ supervisord service.
 |---|---|
 | Requires | `layer-supervisord` |
 | Ports | `8000`, `8080`, `8443` |
-| Volume | `certs` → `~/.traefik/acme` |
+| Mount | `certs` → `~/.traefik/acme` |
 | Service | `traefik` (`/usr/local/bin/traefik --configFile=/etc/traefik/traefik.yml`, `restart: always`) |
 | Pinned version | `v3.4.0` |
 
@@ -43,7 +43,7 @@ reachable `:8000` and `:8443` entrypoints.
 ## Layout
 
 - `charly.yml` — the `traefik:` candy entity (description, `require`, `var`,
-  `port`, `volume`, `service`, `plan`) plus its `skill:` entity.
+  `provide`, `mount`, `service`, `plan`) plus its `skill:` entity.
 - `traefik.yml` — the static config copied to `/etc/traefik/traefik.yml`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.

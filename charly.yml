@@ -12,13 +12,13 @@ traefik:
             - '@github.com/opencharly/layer-supervisord:v2026.271.1817'
         var:
             TRAEFIK_VERSION: v3.4.0
-        port:
-            - 8000
-            - 8080
-            - 8443
-        volume:
-            - name: certs
-              path: "~/.traefik/acme"
+        provide:
+            endpoint:
+                port-8000: {port: 8000}
+                port-8080: {port: 8080}
+                port-8443: {port: 8443}
+        mount:
+            certs: {path: ~/.traefik/acme}
         service:
             - name: traefik
               exec: "/usr/local/bin/traefik --configFile=/etc/traefik/traefik.yml"
@@ -105,5 +105,5 @@ traefik-skill:
         family: infrastructure
         owner: traefik
         description: |-
-            Traefik reverse proxy on ports 8000/8080/443 with automatic TLS and dynamic routing.
+            Traefik reverse proxy on ports 8000/8080/8443 with automatic TLS and dynamic routing.
             Use when working with Traefik, reverse proxy, TLS certificates, or service routing.
