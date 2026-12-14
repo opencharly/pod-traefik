@@ -8,7 +8,7 @@ static config.
 Canonical files:
 
 - `charly.yml` — the `traefik:` candy entity (description, `require`, `var`,
-  `port`, `volume`, `service`, `plan`) and its `skill:` entity.
+  `provide`, `mount`, `service`, `plan`) and its `skill:` entity.
 - `traefik.yml` — the static config copied to `/etc/traefik/traefik.yml`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.

@@ -14,7 +14,7 @@ description: 'Traefik reverse proxy on ports 8000/8080/443 with automatic TLS an
 |----------|-------|
 | Dependencies | `supervisord` |
 | Ports | 8000, 8080, 443 |
-| Volumes | `certs` -> `~/.traefik/acme` |
+| Mounts | `certs` -> `~/.traefik/acme` |
 | Service | `traefik` (supervisord) |
 | Install files | `task:`, `traefik.yml` |
 
