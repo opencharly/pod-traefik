@@ -105,5 +105,5 @@ traefik-skill:
         family: infrastructure
         owner: traefik
         description: |-
-            Traefik reverse proxy on ports 8000/8080/443 with automatic TLS and dynamic routing.
+            Traefik reverse proxy on ports 8000/8080/8443 with automatic TLS and dynamic routing.
             Use when working with Traefik, reverse proxy, TLS certificates, or service routing.
